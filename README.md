@@ -1,4 +1,8 @@
-# snapmaker-u1-mcp
+# Papa's Workshop MCP
+
+This fork of [snapmaker-u1-mcp](https://github.com/JSCodesTech/snapmaker_u1_mcp) keeps the original Python package and CLI names for compatibility. Windows support and four-color 3MF slicing are planned and have not yet been verified.
+
+## Current functionality
 
 MCP server for Snapmaker U1 headless slicing on Ubuntu using **Snapmaker Orca**.
 
@@ -65,8 +69,9 @@ Run management:
 ## Install
 
 ```bash
-git clone git@github.com:JSCodesTech/snapmaker_u1_mcp.git
-cd snapmaker_u1_mcp
+git clone https://github.com/Daling-Cao/papasworkshop_snapmaker_orca_mcp.git
+cd papasworkshop_snapmaker_orca_mcp
+git remote add upstream https://github.com/JSCodesTech/snapmaker_u1_mcp.git
 python3 -m venv .venv
 .venv/bin/pip install -e '.[test]'
 ```
